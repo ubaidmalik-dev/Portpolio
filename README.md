@@ -1,6 +1,8 @@
 # Malik’s Digital Solutions — Website + Personal Portfolio
 
-Open `index.html` to view the business homepage. Click **Founder Portfolio** to open `portfolio/index.html`, preserving the previous animated personal portfolio, photo, CV, and original certificate evidence.
+`index.html` (with the root `style.css` and `script.js`) is the personal portfolio and the first page of the site. **Professional Portfolio** in its menu opens `portfolio/index.html`, the Malik’s Digital Solutions page, which lists remote services only.
+
+The photo, CV and certificates for both pages are in `portfolio/assets/`. Keep those paths: the CV links to the certificates there. The published CV leaves out the passport number and date of birth on purpose.
 
 ## Business information
 Malik’s Digital Solutions · Main Bazaar, Sherqi, Gurmani, Punjab, Pakistan · +92 349 7322743.
