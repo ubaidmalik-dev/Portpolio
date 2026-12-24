@@ -1,5 +1,7 @@
 # Ubaid Ur Rahman — Portfolio
 
+> The personal portfolio page now lives at the site root (`../index.html`). This folder holds the Malik’s Digital Solutions page and the shared `assets/`.
+
 ## Quick start
 Open `index.html` in your browser. For best results, run with VS Code Live Server or any static web server.
 
